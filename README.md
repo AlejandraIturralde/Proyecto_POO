@@ -1,12 +1,14 @@
 # SAY Farm! — Simulador de granja
 
-Materia: Programación Orientada a Objetos | Periodo: [YYYY-N] | Estado: [Completado / En desarrollo]
+Materia: Programación Orientada a Objetos | Periodo: [2026-1] | Estado: Completado
 
 Juego de escritorio desarrollado en Java que permite administrar una granja, cultivar alimentos, cuidar animales y guardar el progreso de cada jugador.
 
 ## Equipo de trabajo
 
 - [Alejandra Iturralde](https://github.com/AlejandraIturralde)
+- [Nathaly Ycaza](https://github.com/NathalyYcaza)
+- [Juan Araujo](https://github.com/Juan04A)
 
 ## Capturas / Demo
 
@@ -86,10 +88,10 @@ La aplicación guarda las partidas en `partidas.dat`, dentro del directorio de t
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | [Completar desde GitHub] |
-| Issues cerrados / PRs fusionados | [Completar] |
+| Commits totales |  |
+| Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
-| Última actualización | [YYYY-MM-DD] |
+| Última actualización | [2026-12-09] |
 
 ## Reflexión y Aprendizajes
 
