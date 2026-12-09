@@ -88,7 +88,7 @@ La aplicación guarda las partidas en `partidas.dat`, dentro del directorio de t
 
 | Indicador | Valor |
 |---|---|
-| Commits totales |  |
+| Commits totales | 6 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
 | Última actualización | [2026-12-09] |
